@@ -67,6 +67,11 @@ Despite the completion of the human genome, over 20% of its regions, primarily c
 
 (#, Co-first author; *, Corresponding author)
 
+### 2026
+**#16**. Yanqing Sun#, Lei Nie#, Shijie Wan# et al., **Dongya Wu**\*, [Multidimensional variation across 8000 complete human centromere sequences](). ***Nature***(in press). (2026).
+
+**#15**. **Dongya Wu#**, Chentao Yang#, Quanyu Chen#, Mingyu Suo#, Feifei Zhou#, Anguo Liu#, Dan Yu#, et al., Guojie Zhang\*, [Hidden genetic diversity in 320 nearly-complete East Asian genome assemblies](). ***Nature***(in press). (2026).
+
 ### 2025
 **#14**. Yujie Huang et al., Longjiang Fan\*, **Dongya Wu**\*, [RIFinder reveals widespread adaptive remote introgression in grass genomes](https://www.cell.com/plant-communications/fulltext/S2590-3462(25)00420-1). ***Plant Communications***. (2025).
 
