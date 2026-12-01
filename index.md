@@ -6,7 +6,7 @@ We are a genomics research group dedicated to illuminating the 'dark matter' of 
 
 ## Contact
 
-**Email**: wudongya@zju.edu.cn
+**Email**: wudongya@zju.edu.cn (Dongyw Wu)
 
 **Phone**: 0571-88208707
 
@@ -17,6 +17,10 @@ We are a genomics research group dedicated to illuminating the 'dark matter' of 
 
 ***
 ## Events
+<li>
+   📅 27th, Nov. 2026 @ Kunming | Team building in Kunming.
+</li>
+
 <li>
    📅 8th, Jul. 2026 @ 🇨🇭 Swiss | Quanyu reports our PGA gene cluster work at IGGsy2026
 </li>
@@ -49,7 +53,15 @@ Despite the completion of the human genome, over 20% of its regions, primarily c
 
 ## Members
 
-
+| Name | Role | Year | Specialty |
+| [Dongya Wu](X) | PI | 2026.7 | Long-read Multi-omics; Centromere Genomics; Rare Disease |
+| [Yujie Huang](https://github.com/dongyawu/PangenomeEvolution) | PostDoc | 2026.7 | Long-read Multi-omics |
+| [Xiaochang Xu](X) | RA | 2026.7 | Comparative Genomics |
+| [Rong Jin](X) | Undergraduate (2027 PhD student Dan Zhang Lab) | 2026.7 | CNV |
+| [Yingru Zhang](X) | Undergraduate (2027 PhD student) | 2026.9 | Human Genomics |
+| [Tianyu Zhu](X) | Undergraduate (2027 PhD student; co-supervised with [Longjiang Fan lab](http://ibi.zju.edu.cn/bioinplant/)) | 2026.11 | Cancer Genomics |
+| [Yizhuo Wang](X) | Undergraduate | 2026.11 | Archiac introgression |
+| [Jia Zhan](X) | Undergraduate (2027 Master student; co-supervised with Prof. Chaoyi Hu) | 2027.1 | Centromere Biology |
 
 ***
 
