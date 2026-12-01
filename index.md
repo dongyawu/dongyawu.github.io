@@ -18,14 +18,14 @@ We are a genomics research group dedicated to illuminating the 'dark matter' of 
 ***
 ## Events
 <li>
-   📅 27th, Nov. 2026 @ Kunming | Team building in Kunming.
+   📅 27th, Nov. 2026 @ Kunming | Team building in Kunming. <details style="display: inline-block;" markdown="1"> <summary> 🔍Details </summary>
    <br>
    <br>
    </details>
 </li>
 
 <li>
-   📅 8th, Jul. 2026 @ 🇨🇭 Swiss | Quanyu reports our PGA gene cluster work at IGGsy2026
+   📅 8th, Jul. 2026 @ 🇨🇭 Swiss | Quanyu reports our PGA gene cluster work at IGGsy2026 <details style="display: inline-block;" markdown="1"> <summary> 🔍Details </summary>
    <br>
    <br>
    </details>
