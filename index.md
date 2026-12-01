@@ -10,7 +10,10 @@ We are a genomics research group dedicated to illuminating the 'dark matter' of 
 
 **Phone**: 0571-88208707
 
-**Affiliation**: [Centre for Evolutionary & Organismal Biology](https://evolution.zju.edu.cn/), ZJU; School of Basic Medical Sciences, ZJU
+**Affiliation**:
+[Centre for Evolutionary & Organismal Biology](https://evolution.zju.edu.cn/), Zhejiang University; 
+School of Basic Medical Sciences, Zhejiang University;
+Department of Medical Genetics and Center for Rare Diseases, the Second Affiliated Hospital, Zhejiang University School of Medicine.
 
 **Location**: Life Sciences Research Interdisciplinary Center, [Zhejiang University](https://www.zju.edu.cn/), China
 
